@@ -27,7 +27,7 @@ RESERVED = {
     ".claude/skills": {"synced", ".trash", "tldraw-offline"},
     ".claude-work/skills": {"synced", ".trash", "tldraw-offline"},
 }
-REMOVED = {"modern-web-guidance", "chrome-extensions"}
+REMOVED = {"modern-web-guidance", "chrome-extensions", "make-bot-ui"}
 
 
 def main():

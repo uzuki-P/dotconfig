@@ -47,7 +47,7 @@ def validate(root):
     for resource, marker in REQUIRED_RULES.items():
         if marker not in (root / resource).read_text():
             errors.append(f'Missing local rule: {resource}')
-    prohibited = re.compile(r'`(?:grok[\w.-]*|claude-opus[\w.-]*|gpt-[5-9][\w.-]*)`|environment:\s*["\']cloud["\']', re.I)
+    prohibited = re.compile(r'`(?:grok[\w.-]*|gemini[\w.-]*|claude-opus[\w.-]*|claude-fable[\w.-]*|gpt-[5-9][\w.-]*)`|environment:\s*["\']cloud["\']', re.I)
     for resource in current:
         if resource.endswith('.md'):
             for number, line in enumerate((root / resource).read_text().splitlines(), 1):

@@ -142,13 +142,5 @@ class UpdateGuard(unittest.TestCase):
         self.assertTrue(any('Unsupported upstream instruction' in e for e in GUARD.validate(self.root)))
 
 
-@unittest.skipUnless(shutil.which('bun'), 'bun is not installed')
-class PlanCheck(unittest.TestCase):
-    def test_upstream_plan_checker_suite(self):
-        scripts = ROOT / 'pstack/skills/poteto-mode/scripts'
-        result = subprocess.run(['bun', 'test', 'check-plan.test.ts'], cwd=scripts, capture_output=True, text=True)
-        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
-
-
 if __name__ == '__main__':
     unittest.main()

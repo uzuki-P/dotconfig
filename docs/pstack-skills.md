@@ -1,6 +1,6 @@
 # Current installation
 
-The active installation is the full upstream pstack at `4dd1d05`, with 34 public skills and 24 private principle references. Agents never post to team chat or change tickets. Unslop is no longer injected into every session. See the 2026-10-30 section at the end. Earlier sections describe the installation history.
+The active installation is upstream pstack at `792440e`, with 33 public skills and 24 private principle references. make-bot-ui, Bugbot triage, Benny, and Gemini and Grok model defaults are not installed. Agents never post to team chat or change tickets. See the 2026-11-22 section at the end. Earlier sections describe the installation history.
 
 # Agent skill changes on 2026-10-01
 
@@ -196,3 +196,20 @@ Replaced domain-modeling with a local version. It keeps the `CONTEXT.md` and `do
 
 Projects whose `AGENTS.md` mentions `docs/agents/triage-labels.md` keep those files. They are inert without the triage skill.
 
+## Upstream update to 792440e on 2026-11-22
+
+Updated pstack from `4dd1d05` to upstream `792440e`. A three-way merge in a scratch repository carried the local layer onto the new text: the RUNTIME.md pointer and OpenCode metadata, `inherit-parent` in place of every Cursor model slug, local swarm workers in worktrees, the no team chat or ticket rule, the native setup-pstack, and the read-only worktree audit.
+
+Upstream shortened most skills. How and why are now one-pass skills, reflect and architect lost their reviewer prompts, and why no longer ships Slack, Linear, Datadog, Sentry, Notion, or Databricks source playbooks. The orchestrate playbook and `check-plan.mjs` are gone upstream. New files are poteto-mode's `worker.md`, the first line of every subagent kickoff, and statechart's `kill.ts` and `janitor.ts`, which clean up only the temporary directories statechart creates. `worker.md` also carries the RUNTIME.md pointer and the no-messages rule.
+
+Removed external services:
+
+- make-bot-ui, the Grok Bot webhook page builder, with its shared link and OpenCode command. It is in LOCAL_POLICY.json's removedSkills and sync-skills.py's REMOVED set.
+- Bugbot's triage reference. Babysit triages all review comments the same way. The watch-pr helper still recognizes Bugbot threads in its code, which is inert without Bugbot.
+- Gemini and Fable panel defaults, the Opus slug pinned in `poteto-agent.md`, and the Grok Bot, Benny, and Slack sections of the README and guide. `validate-pstack.py` now also rejects `gemini-*` and `claude-fable-*` slugs.
+
+Upstream retired the `hardest tasks`, `how explorer`, `how explainer`, `why investigators`, `why synthesizer`, `reflect tooling`, `reflect judgment, divergent, synthesizer`, and `architect runners` roles. They were dropped from every MODELS.json profile, setup-pstack, and RUNTIME.md. The remaining roles keep their selections. The worktree-cleanup playbook now calls `python3 scripts/worktree-audit.py`, fixing an earlier reference to the `.sh` script with the Python script's arguments.
+
+Checks run: `just validate-pstack`, `python3 -m unittest discover -s _home/.agents/tests` (13 tests, the check-plan test removed with its script), upstream's watch-pr bun suite in a temporary copy (54 pass), frontmatter and relative-link checks for every installed skill and agent, then `just sync-skills` and `just validate-skills` (50 skills across 6 home directories). The statechart suite was not run.
+
+The previous tree and OpenCode commands are backed up at `/home/uzuki_p/.local/share/agent-skill-backups/20261122-pstack-update-792440e`. Link recovery records are at `/home/uzuki_p/.local/share/agent-skill-backups/1795303980286377005-home-sync`.

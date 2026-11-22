@@ -39,78 +39,6 @@
             "effort": "medium"
           }
         },
-        "hardest tasks": {
-          "providerInstanceId": "claudeAgent",
-          "model": "claude-opus-5-5",
-          "options": {
-            "effort": "medium"
-          }
-        },
-        "how explorer": {
-          "providerInstanceId": "claudeAgent",
-          "model": "claude-haiku-5-5",
-          "options": {
-            "effort": "medium"
-          }
-        },
-        "how explainer": {
-          "providerInstanceId": "claudeAgent",
-          "model": "claude-opus-5-5",
-          "options": {
-            "effort": "medium"
-          }
-        },
-        "why investigators": {
-          "providerInstanceId": "claudeAgent",
-          "model": "claude-sonnet-5-5",
-          "options": {
-            "effort": "medium"
-          }
-        },
-        "why synthesizer": {
-          "providerInstanceId": "claudeAgent",
-          "model": "claude-opus-5-5",
-          "options": {
-            "effort": "medium"
-          }
-        },
-        "reflect tooling": {
-          "providerInstanceId": "claudeAgent",
-          "model": "claude-opus-5-5",
-          "options": {
-            "effort": "medium"
-          }
-        },
-        "reflect judgment, divergent, synthesizer": {
-          "providerInstanceId": "claudeAgent",
-          "model": "claude-opus-5-5",
-          "options": {
-            "effort": "medium"
-          }
-        },
-        "architect runners": [
-          {
-            "providerInstanceId": "claudeAgent",
-            "model": "claude-opus-5-5",
-            "options": {
-              "effort": "medium"
-            }
-          },
-          {
-            "providerInstanceId": "claudeAgent",
-            "model": "claude-opus-5-5",
-            "options": {
-              "effort": "medium"
-            }
-          },
-          {
-            "providerInstanceId": "claudeAgent",
-            "model": "claude-opus-5-5",
-            "options": {
-              "effort": "medium"
-            }
-          }
-        ],
         "interrogate reviewers": [
           {
             "providerInstanceId": "claudeAgent",
@@ -201,68 +129,6 @@
             "effort": "medium"
           }
         },
-        "hardest tasks": {
-          "model": "opus",
-          "options": {
-            "effort": "medium"
-          }
-        },
-        "how explorer": {
-          "model": "haiku",
-          "options": {
-            "effort": "medium"
-          }
-        },
-        "how explainer": {
-          "model": "opus",
-          "options": {
-            "effort": "medium"
-          }
-        },
-        "why investigators": {
-          "model": "sonnet",
-          "options": {
-            "effort": "medium"
-          }
-        },
-        "why synthesizer": {
-          "model": "opus",
-          "options": {
-            "effort": "medium"
-          }
-        },
-        "reflect tooling": {
-          "model": "opus",
-          "options": {
-            "effort": "medium"
-          }
-        },
-        "reflect judgment, divergent, synthesizer": {
-          "model": "opus",
-          "options": {
-            "effort": "medium"
-          }
-        },
-        "architect runners": [
-          {
-            "model": "opus",
-            "options": {
-              "effort": "medium"
-            }
-          },
-          {
-            "model": "opus",
-            "options": {
-              "effort": "medium"
-            }
-          },
-          {
-            "model": "opus",
-            "options": {
-              "effort": "medium"
-            }
-          }
-        ],
         "interrogate reviewers": [
           {
             "model": "opus",
@@ -327,18 +193,6 @@
         "perf-issue": "inherit-parent",
         "hillclimb": "inherit-parent",
         "judgment and prose": "inherit-parent",
-        "hardest tasks": "inherit-parent",
-        "how explorer": "inherit-parent",
-        "how explainer": "inherit-parent",
-        "why investigators": "inherit-parent",
-        "why synthesizer": "inherit-parent",
-        "reflect tooling": "inherit-parent",
-        "reflect judgment, divergent, synthesizer": "inherit-parent",
-        "architect runners": [
-          "inherit-parent",
-          "inherit-parent",
-          "inherit-parent"
-        ],
         "interrogate reviewers": [
           "inherit-parent",
           "inherit-parent",
