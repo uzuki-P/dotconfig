@@ -5,4 +5,5 @@
 --ignore=docs
 --ignore=^_template$
 --ignore=setup.sh
+--ignore=^AGENTS\.md$
 --ignore=DS_Store

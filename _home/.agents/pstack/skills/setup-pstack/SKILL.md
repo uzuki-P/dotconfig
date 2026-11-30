@@ -1,8 +1,9 @@
 ---
 name: setup-pstack
 description: Configure pstack delegate and review models for Claude Code, OpenCode, or T3 Code. Use for setup-pstack, configuring pstack models, or changing its reasoning budget.
+disable-model-invocation: true
 metadata:
-  opencode/autoinvoke: 'true'
+  opencode/autoinvoke: 'false'
   opencode/slash: 'true'
 ---
 

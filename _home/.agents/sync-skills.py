@@ -18,16 +18,22 @@ TARGETS = (
     ".agents/skills",
     ".claude/skills",
     ".claude-work/skills",
+    ".gemini/config/skills",
     ".zcode/skills",
-    ".openwiki/skills",
     ".config/opencode/skills",
 )
-# tldraw Desktop installs and updates tldraw-offline itself (~/.config/tldraw/agent-skills.json).
 RESERVED = {
-    ".claude/skills": {"synced", ".trash", "tldraw-offline"},
-    ".claude-work/skills": {"synced", ".trash", "tldraw-offline"},
+    ".claude/skills": {"synced", ".trash"},
+    ".claude-work/skills": {"synced", ".trash"},
 }
-REMOVED = {"modern-web-guidance", "chrome-extensions", "make-bot-ui"}
+REMOVED = {
+    "modern-web-guidance",
+    "chrome-extensions",
+    "make-bot-ui",
+    "ketchup-video",
+    "in-your-own-words",
+    "sharpen",
+}
 
 
 def main():

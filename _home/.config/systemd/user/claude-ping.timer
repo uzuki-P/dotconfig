@@ -2,10 +2,10 @@
 Description=Ping Claude at the start of each work block
 
 [Timer]
-# 5h-window chain with the afternoon reset at 14:30.
-OnCalendar=*-*-* 09:30
-OnCalendar=*-*-* 14:30
-OnCalendar=*-*-* 19:30
+# 5h-window chain with the afternoon reset at 15:00.
+OnCalendar=*-*-* 10:00
+OnCalendar=*-*-* 15:00
+OnCalendar=*-*-* 20:00
 Persistent=true
 Unit=claude-ping.service
 

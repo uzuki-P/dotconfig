@@ -1,13 +1,8 @@
----
-name: compose-expressive
-description: Build or redesign Kotlin Compose UI with Material 3 Expressive when explicitly invoked, selected by material-expressive, requested by the user, or established by project docs or UI code. Use maintained dotconfig modules where available. Ordinary Compose or Material 3 alone does not activate this skill. Preserve existing stacks and targets.
----
-
 # Compose expressive
 
 Apply this skill when explicitly invoked, selected by `material-expressive`, or the task or project already establishes Material 3 Expressive. Ordinary Compose or Material 3 alone does not activate it. Within that scope, use Kotlin Compose Multiplatform with Material 3 Expressive as the default for new personal Android, iOS, and desktop apps unless the task specifies another stack or direction. Include only the requested platforms. Adapt the template patterns to the target's purpose and supported platforms.
 
-For new personal websites and web apps, use `web-expressive` and shadcn-m3e by default. Compose Multiplatform can also run in browsers through Kotlin/Wasm, but use that option when the user requests it or explicitly chooses shared Compose UI across native and web targets. For an existing Compose web target, preserve its stack and check browser and library compatibility. Keep these defaults within new work or requested migrations.
+For new personal websites and web apps, use `references/web.md` and shadcn-m3e by default. Compose Multiplatform can also run in browsers through Kotlin/Wasm, but use that option when the user requests it or explicitly chooses shared Compose UI across native and web targets. For an existing Compose web target, preserve its stack and check browser and library compatibility. Keep these defaults within new work or requested migrations.
 
 ## Read the relevant template
 

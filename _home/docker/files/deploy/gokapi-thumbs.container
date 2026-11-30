@@ -14,7 +14,9 @@ PublishPort=127.0.0.1:53845:53845
 Network=pasta:-T,53842
 UserNS=keep-id:uid=10001,gid=10001
 Volume=%h/docker/files/thumbs-cache:/cache:Z
-Volume=%h/docker/files/secrets/thumbs-api-key:/run/secrets/thumbs-api-key:ro,Z
+# Mounted under /run, not /run/secrets, for the reason in cloudflared.container.
+Volume=%h/docker/files/secrets/thumbs-api-key:/run/thumbs-api-key:ro,Z
+Environment=THUMBS_KEY_FILE=/run/thumbs-api-key
 Environment=THUMBS_GOKAPI_URL=http://127.0.0.1:53842
 ReadOnly=true
 NoNewPrivileges=true

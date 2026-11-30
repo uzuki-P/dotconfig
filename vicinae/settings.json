@@ -132,6 +132,11 @@
       "developer": {
          "enabled": false
       },
+      "files": {
+         "preferences": {
+            "indexingPaths": ["/home/uzuki_p/Downloads"]
+         }
+      },
       "raycast-compat": {
          "enabled": true
       },

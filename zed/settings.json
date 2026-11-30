@@ -32,7 +32,21 @@
 	"redact_private_values": false,
 	"cli_default_open_behavior": "new_window",
 	"agent_servers": {
-		"claude-acp": {
+		"antigravity-acp": {
+   "default_config_options": {
+    "model": "gemini-4-neon",
+    "thinking_level": "medium"
+   },
+   "favorite_config_option_values": {
+    "model": [
+     "gemini-4-neon",
+     "claude-opus-5-5",
+     "claude-sonnet-5-5"
+    ]
+   },
+   "type": "registry"
+  },
+  "claude-acp": {
 			"type": "registry"
 		}
 	},
@@ -110,12 +124,12 @@
 	},
 	"agent": {
 		"threads_sidebar": {
-			"auto_open": false
-		},
+   "position": "right",
+   "auto_open": true
+  },
 		"threads_sidebar": {
 			"auto_open": false
 		},
-		"button": false,
   "profiles": {
 			"bypass": {
 				"name": "Bypass",
@@ -145,7 +159,6 @@
 			"provider": "anthropic",
 			"model": "claude-haiku-5-5"
 		},
-		"sidebar_side": "right",
 		"default_profile": "bypass",
 		"dock": "left",
 		"tool_permissions": {

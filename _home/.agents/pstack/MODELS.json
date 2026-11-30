@@ -5,93 +5,100 @@
       "budget": "inherit",
       "roles": {
         "feature, refactoring": {
-          "providerInstanceId": "claudeAgent",
-          "model": "claude-sonnet-5-5",
+          "providerInstanceId": "antigravity",
+          "model": "gemini-4-neon",
           "options": {
-            "effort": "medium"
+            "thought_level": "medium"
           }
         },
         "bug-fix": {
-          "providerInstanceId": "claudeAgent",
+          "providerInstanceId": "claudeWork",
           "model": "claude-opus-5-5",
           "options": {
             "effort": "medium"
           }
         },
         "perf-issue": {
-          "providerInstanceId": "claudeAgent",
+          "providerInstanceId": "claudeWork",
           "model": "claude-opus-5-5",
           "options": {
             "effort": "medium"
           }
         },
         "hillclimb": {
-          "providerInstanceId": "claudeAgent",
+          "providerInstanceId": "claudeWork",
           "model": "claude-opus-5-5",
           "options": {
             "effort": "medium"
           }
         },
         "judgment and prose": {
-          "providerInstanceId": "claudeAgent",
-          "model": "claude-opus-5-5",
+          "providerInstanceId": "antigravity",
+          "model": "gemini-4-neon",
           "options": {
-            "effort": "medium"
+            "thought_level": "high"
           }
         },
         "interrogate reviewers": [
           {
-            "providerInstanceId": "claudeAgent",
+            "providerInstanceId": "claudeWork",
             "model": "claude-opus-5-5",
             "options": {
               "effort": "medium"
             }
           },
           {
-            "providerInstanceId": "claudeAgent",
-            "model": "claude-opus-5-5",
+            "providerInstanceId": "antigravity",
+            "model": "gemini-4-neon",
             "options": {
-              "effort": "medium"
+              "thought_level": "high"
             }
           }
         ],
         "arena runners": [
           {
-            "providerInstanceId": "claudeAgent",
+            "providerInstanceId": "claudeWork",
             "model": "claude-opus-5-5",
             "options": {
               "effort": "medium"
             }
           },
           {
-            "providerInstanceId": "claudeAgent",
+            "providerInstanceId": "claudeWork",
             "model": "claude-opus-5-5",
             "options": {
               "effort": "medium"
             }
           },
           {
-            "providerInstanceId": "claudeAgent",
-            "model": "claude-opus-5-5",
+            "providerInstanceId": "antigravity",
+            "model": "gemini-4-neon",
             "options": {
-              "effort": "medium"
+              "thought_level": "high"
             }
           }
         ],
         "arena cross-judge pool": [
           {
-            "providerInstanceId": "claudeAgent",
+            "providerInstanceId": "claudeWork",
             "model": "claude-opus-5-5",
             "options": {
               "effort": "medium"
             }
+          },
+          {
+            "providerInstanceId": "antigravity",
+            "model": "gemini-4-neon",
+            "options": {
+              "thought_level": "high"
+            }
           }
         ],
         "swarm workers": {
-          "providerInstanceId": "claudeAgent",
-          "model": "claude-sonnet-5-5",
+          "providerInstanceId": "antigravity",
+          "model": "gemini-4-neon",
           "options": {
-            "effort": "medium"
+            "thought_level": "medium"
           }
         }
       }

@@ -1,11 +1,6 @@
----
-name: web-expressive
-description: Build or redesign web UI with Material 3 Expressive using shadcn-m3e when explicitly invoked, selected by material-expressive, requested by the user, or established by project docs or UI code. Do not apply automatically to generic web work. Preserve existing stacks unless migration is requested.
----
-
 # Web expressive
 
-Apply this skill when explicitly invoked, selected by `material-expressive`, or the task or project already establishes Material 3 Expressive. Generic web work does not activate it. Within that scope, use React with shadcn-m3e as the default for new personal websites and web apps unless the user specifies another stack or design direction. This is a web implementation of Material 3 Expressive, separate from Kotlin Compose Multiplatform. Native Android, iOS, and desktop apps default to `compose-expressive`. An explicitly requested shared Compose web UI uses Kotlin/Wasm instead.
+Apply this skill when explicitly invoked, selected by `material-expressive`, or the task or project already establishes Material 3 Expressive. Generic web work does not activate it. Within that scope, use React with shadcn-m3e as the default for new personal websites and web apps unless the user specifies another stack or design direction. This is a web implementation of Material 3 Expressive, separate from Kotlin Compose Multiplatform. Native Android, iOS, and desktop apps default to `references/compose.md`. An explicitly requested shared Compose web UI uses Kotlin/Wasm instead.
 
 ## Inspect and integrate
 

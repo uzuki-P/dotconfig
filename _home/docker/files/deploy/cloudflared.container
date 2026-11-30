@@ -20,9 +20,11 @@ UserNS=keep-id:uid=65532,gid=65532
 # The tunnel is remotely managed and has no public hostname; only the relay
 # Worker's VPC service binding reaches Gokapi through it. The token is read
 # from a file so it never appears in the container's environment, argv, or
-# podman inspect output.
-Volume=%h/docker/files/secrets/tunnel-token:/run/secrets/tunnel-token:ro,Z
-Exec=tunnel --no-autoupdate run --token-file /run/secrets/tunnel-token
+# podman inspect output. It is mounted straight under /run, which exists as a
+# tmpfs in read-only containers: crun 1.31 cannot create a missing parent such
+# as /run/secrets for a single-file mount on a read-only rootfs.
+Volume=%h/docker/files/secrets/tunnel-token:/run/tunnel-token:ro,Z
+Exec=tunnel --no-autoupdate run --token-file /run/tunnel-token
 ReadOnly=true
 NoNewPrivileges=true
 DropCapability=all

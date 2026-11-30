@@ -15,9 +15,11 @@ An explicit impending usage or context limit warning requires an immediate hando
 
 ## Location and reuse
 
-Store handoffs outside repositories at `~/projects/_md/YYYY-MM-DD_HHMMSS-project-task/handoff.md`. Use local time for the folder's creation timestamp and short project and task names. Create the task folder when needed. Reuse it across threads and worktrees, including after a branch or working directory changes. Add other Markdown files only when the task needs them.
+When the project's instructions set a location and naming for handoffs, use them. For example, capital-crm's AGENTS.md ("Docs And Structure") puts handoffs in `.scratch/<epoch>_<topic>.md`, which `scripts/check-docs.mjs` enforces. When that location is inside the repository, write to the main checkout's copy, such as `/home/uzuki_p/projects/capital-crm/.scratch/`, so every worktree of the task finds the same file. Otherwise store handoffs outside repositories at `~/projects/_md/YYYY-MM-DD_HHMMSS-project-task/handoff.md`, using local time for the folder's creation timestamp and short project and task names, and create the task folder when needed.
 
-Use the task path already established in the conversation or an explicitly supplied handoff. If no path is supplied, inspect matching task folders. Ask when the intended task is ambiguous. Do not assume the newest folder is the right task.
+Reuse the same handoff across threads and worktrees, including after a branch or working directory changes. Add other Markdown files only when the task needs them, following the project's naming when it has one.
+
+Use the handoff path already established in the conversation or an explicitly supplied handoff. If no path is supplied, inspect matching handoffs in the location that applies to the project. Ask when the intended task is ambiguous. Do not assume the newest file is the right task.
 
 ## What to record
 

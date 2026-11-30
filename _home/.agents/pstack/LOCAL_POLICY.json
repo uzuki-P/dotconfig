@@ -1,10 +1,13 @@
 {
   "version": 1,
-  "reviewedAt": "2026-11-22",
+  "reviewedAt": "2026-11-30",
   "removedSkills": [
     "chrome-extensions",
+    "in-your-own-words",
+    "ketchup-video",
     "make-bot-ui",
-    "modern-web-guidance"
+    "modern-web-guidance",
+    "sharpen"
   ],
   "removedResources": [
     "skills/poteto-mode/playbooks/orchestrate.md",
@@ -124,16 +127,8 @@
       "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
       "executable": false
     },
-    "skills/in-your-own-words/SKILL.md": {
-      "sha256": "385d42995a397e68b4eda82d2f3b1ac306f9edd67035468b34b772e4aa378b94",
-      "executable": false
-    },
-    "skills/in-your-own-words/agents/openai.yaml": {
-      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
-      "executable": false
-    },
     "skills/interrogate/SKILL.md": {
-      "sha256": "0bfe9b705e908f53c5344f33eef20438d3ee389c45435c34baba624a7b0fe3d6",
+      "sha256": "912c37110fa3648fdaad3e341aaa2f322e24a74033ad6a3690f29fa8172d3268",
       "executable": false
     },
     "skills/interrogate/agents/openai.yaml": {
@@ -145,14 +140,6 @@
       "executable": false
     },
     "skills/ketchup/agents/openai.yaml": {
-      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
-      "executable": false
-    },
-    "skills/ketchup-video/SKILL.md": {
-      "sha256": "f09a1c142d93333f3c60edd90842b87af2376050baac802641a0b045b0879d2e",
-      "executable": false
-    },
-    "skills/ketchup-video/agents/openai.yaml": {
       "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
       "executable": false
     },
@@ -181,7 +168,7 @@
       "executable": false
     },
     "skills/poteto-help/SKILL.md": {
-      "sha256": "19d813db42f49a423aa0a6ed8b27797160287360b0b98d7bf11ac0025ad0a796",
+      "sha256": "ff020e1e7d78fb4095bb806c5d475a835b68e773b5ea011eaeb716e177baf3a8",
       "executable": false
     },
     "skills/poteto-help/agents/openai.yaml": {
@@ -193,7 +180,7 @@
       "executable": false
     },
     "skills/poteto-help/references/recipes.md": {
-      "sha256": "5323aca73a39a3b607c2bb22cd33551fe893563dfd4b104df838da010e9fc702",
+      "sha256": "9165828dd8fce5a8f32d14290cc29f89ee9be1fd0dbc25c34ed46856c1b10771",
       "executable": false
     },
     "skills/poteto-mode/SKILL.md": {
@@ -477,18 +464,10 @@
       "executable": false
     },
     "skills/setup-pstack/SKILL.md": {
-      "sha256": "288c210b7c5745ffaf9c72b99ed40c569640aaebec590a1ba04ff5fdbf04cb25",
+      "sha256": "afbf7c59723b29226394d7f821feac2d07a3b4a6444ce0950ba2db9a6e82fb95",
       "executable": false
     },
     "skills/setup-pstack/agents/openai.yaml": {
-      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
-      "executable": false
-    },
-    "skills/sharpen/SKILL.md": {
-      "sha256": "c31b07ae8594a1380bef66736fa5ecd3b844c266520a517d854dca1ce4d9532e",
-      "executable": false
-    },
-    "skills/sharpen/agents/openai.yaml": {
       "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
       "executable": false
     },
