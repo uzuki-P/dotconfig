@@ -17,14 +17,12 @@ HOME = Path.home()
 TARGETS = (
     ".agents/skills",
     ".claude/skills",
-    ".claude-work/skills",
     ".gemini/config/skills",
     ".zcode/skills",
     ".config/opencode/skills",
 )
 RESERVED = {
     ".claude/skills": {"synced", ".trash"},
-    ".claude-work/skills": {"synced", ".trash"},
 }
 REMOVED = {
     "modern-web-guidance",

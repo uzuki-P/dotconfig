@@ -1,1 +1,0 @@
-../../.claude/agents/poteto-agent.md

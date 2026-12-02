@@ -8,13 +8,14 @@ The synchronization covers these home directories:
 
 - `~/.agents/skills`
 - `~/.claude/skills`
-- `~/.claude-work/skills` (second Claude Code profile, added 2026-11-02)
 - `~/.gemini/config/skills` (Antigravity global skills, also linked by T3 Code's Antigravity provider, added 2026-11-23)
 - `~/.zcode/skills`
 - `~/.openwiki/skills`
 - `~/.config/opencode/skills`
 
 Since 2026-10-30, `~/.codex/skills` is no longer synchronized because Codex is no longer used. Its existing links were left in place and no longer receive new skills.
+
+On 2026-12-02, the second Claude Code profile (`~/.claude-work`) was retired: the work account now signs in to the default `~/.claude` profile. `~/.claude-work/skills` is no longer synchronized, and the `_home/.claude-work` Stow package was removed.
 
 On 2026-11-03, removed `~/.config/goose` because the Goose agent is not installed; it held only skill links, an empty config, and empty hints. The backup is at `/home/uzuki_p/.local/share/agent-skill-backups/20261103-114512-remove-goose`. `~/go/bin/goose` is the pressly/goose database migration tool and was kept. The same day, `~/.claude-work/CLAUDE.md` was linked to the shared `_home/.codex/AGENTS.md`, so the work profile reads the same global instructions as the other agents.
 
